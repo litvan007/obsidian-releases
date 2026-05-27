@@ -29167,5 +29167,12 @@
     "author": "malweis",
     "description": "This plugin has not been manually reviewed by Obsidian staff. Prepares your note for posting on Discord: adds paragraph indentation, strips frontmatter and tags, and splits into 2,000 or 4,000 character chunks with copy buttons.",
     "repo": "malweis/obsidian-discord-export"
+  },
+  {
+    "id": "share-note-selfhosted",
+    "name": "Share Note (Self-Hosted)",
+    "author": "litvan007",
+    "description": "Share notes to your self-hosted server with one click. Generates a shareable link with uploaded images.",
+    "repo": "litvan007/obsidian-share-note-selfhosted"
   }
 ]
